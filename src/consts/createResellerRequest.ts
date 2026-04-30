@@ -1,0 +1,1 @@
+export const resellerRequestEndpoint = process.env.NEXT_PUBLIC_CREATE_RESELLER_REQUEST_ENDPOINT || 'http://localhost:3000/api/resellers/requests'

@@ -1,0 +1,1 @@
+export const locationAvailabilityEndpoint = process.env.NEXT_PUBLIC_LOCATION_AVAILABILITY_ENDPOINT as string;

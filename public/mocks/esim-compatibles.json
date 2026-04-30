@@ -1,0 +1,435 @@
+{
+  "eSims": [
+    {
+      "brand": "Apple",
+      "models": [
+        { "name": "iPhone XR", "max_eSIMs": 20 },
+        { "name": "iPhone XS", "max_eSIMs": 20 },
+        { "name": "iPhone XS Max", "max_eSIMs": 20 },
+        { "name": "iPhone 11", "max_eSIMs": 20 },
+        { "name": "iPhone 11 Pro", "max_eSIMs": 20 },
+        { "name": "iPhone 11 Pro Max", "max_eSIMs": 20 },
+        { "name": "iPhone 12 Mini", "max_eSIMs": 20 },
+        { "name": "iPhone 12", "max_eSIMs": 20 },
+        { "name": "iPhone 12 Pro", "max_eSIMs": 20 },
+        { "name": "iPhone 12 Pro Max", "max_eSIMs": 20 },
+        { "name": "iPhone 13 Mini", "max_eSIMs": 20 },
+        { "name": "iPhone 13", "max_eSIMs": 20 },
+        { "name": "iPhone 13 Pro", "max_eSIMs": 20 },
+        { "name": "iPhone 13 Pro Max", "max_eSIMs": 20 },
+        { "name": "iPhone 14", "max_eSIMs": 20 },
+        { "name": "iPhone 14 Plus", "max_eSIMs": 20 },
+        { "name": "iPhone 14 Pro", "max_eSIMs": 20 },
+        { "name": "iPhone 14 Pro Max", "max_eSIMs": 20 },
+        { "name": "iPhone 15", "max_eSIMs": 20 },
+        { "name": "iPhone 15 Plus", "max_eSIMs": 20 },
+        { "name": "iPhone 15 Pro", "max_eSIMs": 20 },
+        { "name": "iPhone 15 Pro Max", "max_eSIMs": 20 },
+        { "name": "iPhone 16", "max_eSIMs": 20 },
+        { "name": "iPhone 16 Plus", "max_eSIMs": 20 },
+        { "name": "iPhone 16 Pro", "max_eSIMs": 20 },
+        { "name": "iPhone 16 Pro Max", "max_eSIMs": 20 },
+        { "name": "iPhone 17", "max_eSIMs": 20 },
+        { "name": "iPhone 17 Pro", "max_eSIMs": 20 },
+        { "name": "iPhone 17 Pro Max", "max_eSIMs": 20 },
+        { "name": "iPad Pro (2018 en adelante)", "max_eSIMs": 20 },
+        { "name": "iPad Air", "max_eSIMs": 20 },
+        { "name": "iPad", "max_eSIMs": 20 },
+        { "name": "iPhone SE (2022)", "max_eSIMs": 20 },
+        { "name": "iPhone SE (2020)", "max_eSIMs": 20 },
+        { "name": "Watch Series 3", "max_eSIMs": 20 },
+        { "name": "Watch Series 4", "max_eSIMs": 20 },
+        { "name": "Watch Series 5", "max_eSIMs": 20 },
+        { "name": "Watch Series 6", "max_eSIMs": 20 },
+        { "name": "Watch SE", "max_eSIMs": 20 },
+        { "name": "iPhone Air", "max_eSIMs": 20 }      
+      ]
+    },
+    {
+      "brand": "Google",
+      "models": [
+        { "name": "Pixel 2", "max_eSIMs": 1 },
+        { "name": "Pixel 2 XL", "max_eSIMs": 1 },
+        { "name": "Pixel 3", "max_eSIMs": 1 },
+        { "name": "Pixel 3 XL", "max_eSIMs": 1 },
+        { "name": "Pixel 3a", "max_eSIMs": 1 },
+        { "name": "Pixel 3a XL", "max_eSIMs": 1 },
+    
+        { "name": "Pixel 4", "max_eSIMs": 1 },
+        { "name": "Pixel 4 XL", "max_eSIMs": 1 },
+        { "name": "Pixel 4a", "max_eSIMs": 1 },
+        { "name": "Pixel 4a (5G)", "max_eSIMs": 1 },
+    
+        { "name": "Pixel 5", "max_eSIMs": 1 },
+        { "name": "Pixel 5a", "max_eSIMs": 1 },
+        { "name": "Pixel 5a 5G", "max_eSIMs": 1 },
+    
+        { "name": "Pixel 6", "max_eSIMs": 1 },
+        { "name": "Pixel 6a", "max_eSIMs": 1 },
+        { "name": "Pixel 6 Pro", "max_eSIMs": 1 },
+        { "name": "Pixel 7", "max_eSIMs": 1 },
+        { "name": "Pixel 7a", "max_eSIMs": 1 },
+        { "name": "Pixel 7 Pro", "max_eSIMs": 1 },
+        { "name": "Pixel 8", "max_eSIMs": 1 },
+        { "name": "Pixel 8a", "max_eSIMs": 1 },
+        { "name": "Pixel 8 Pro", "max_eSIMs": 1 },
+        { "name": "Pixel 9", "max_eSIMs": 1 },
+        { "name": "Pixel 9 Pro", "max_eSIMs": 1 },
+    
+        { "name": "Pixel 9 Pro Fold", "max_eSIMs": 1 },
+        { "name": "Pixel 9 Pro XL", "max_eSIMs": 1 },
+        { "name": "Pixel 9a", "max_eSIMs": 1 },
+    
+        { "name": "Pixel 10", "max_eSIMs": 1 },
+        { "name": "Pixel 10 Pro", "max_eSIMs": 1 },
+        { "name": "Pixel 10 Pro XL", "max_eSIMs": 1 },
+        { "name": "Pixel 10 Pro Fold", "max_eSIMs": 1 },
+    
+        { "name": "Pixel Fold", "max_eSIMs": 1 }
+      ]
+    },    
+    {
+      "brand": "Rakuten",
+      "models": [
+        { "name": "Rakuten Mini", "max_eSIMs": 1 },
+        { "name": "Big S", "max_eSIMs": 1 },
+        { "name": "Big", "max_eSIMs": 1 },
+        { "name": "Hand", "max_eSIMs": 1 },
+        { "name": "Hand 5G", "max_eSIMs": 1 }
+      ]
+    },
+    {
+      "brand": "Sony",
+      "models": [
+        { "name": "Xperia 10 III Lite", "max_eSIMs": 1 },
+        { "name": "Xperia 10 IV", "max_eSIMs": 1 },
+        { "name": "Xperia 10 V", "max_eSIMs": 1 },
+        { "name": "Xperia 1 IV", "max_eSIMs": 1 },
+        { "name": "Xperia 1 V", "max_eSIMs": 1 },
+        { "name": "Xperia 5 IV", "max_eSIMs": 1 },
+        { "name": "Xperia 5 V", "max_eSIMs": 1 },
+        { "name": "Xperia Ace III", "max_eSIMs": 1 },
+    
+        { "name": "Xperia 1 VI", "max_eSIMs": 1 },
+        { "name": "Xperia 10 VI", "max_eSIMs": 1 },
+        { "name": "Xperia 1 VII", "max_eSIMs": 1 },
+        { "name": "Xperia 10 VII", "max_eSIMs": 1 }
+      ]
+    },    
+    {
+      "brand": "Honor",
+      "models": [
+        { "name": "Magic 4 Pro", "max_eSIMs": 1 },
+        { "name": "Magic 5 Pro", "max_eSIMs": 1 },
+
+        { "name": "HONOR 200", "max_eSIMs": 1 },
+        { "name": "HONOR 200 Pro", "max_eSIMs": 1 },
+        { "name": "HONOR 90", "max_eSIMs": 1 },
+        { "name": "HONOR Magic V2", "max_eSIMs": 1 },
+        { "name": "HONOR Magic6 Pro", "max_eSIMs": 1 },
+        { "name": "HONOR 400 Lite", "max_eSIMs": 1 },
+        { "name": "HONOR Magic V3", "max_eSIMs": 1 },
+        { "name": "HONOR Magic7 Lite", "max_eSIMs": 1 },
+        { "name": "HONOR Magic7 Pro", "max_eSIMs": 1 },
+        { "name": "HONOR 400", "max_eSIMs": 1 },
+        { "name": "HONOR 400 Pro", "max_eSIMs": 1 },
+        { "name": "HONOR Magic V5", "max_eSIMs": 1 }
+      ]
+    },
+    {
+      "brand": "Xiaomi",
+      "models": [
+        { "name": "12T Pro", "max_eSIMs": 1 },
+        { "name": "13", "max_eSIMs": 1 },
+        { "name": "13 Lite", "max_eSIMs": 1 },
+        { "name": "13 Pro", "max_eSIMs": 1 },
+        { "name": "13 Pro+", "max_eSIMs": 1 },
+        { "name": "14", "max_eSIMs": 1 }
+      ]
+    },
+    {
+      "brand": "Sharp",
+      "models": [
+        { "name": "Aquos Sense6s", "max_eSIMs": 1 },
+        { "name": "Aquos Sense 7", "max_eSIMs": 1 },
+        { "name": "Aquos Sense 7 Plus", "max_eSIMs": 1 },
+        { "name": "Aquos Sense4 Lite", "max_eSIMs": 1 },
+        { "name": "Aquos Wish", "max_eSIMs": 1 },
+        { "name": "Aquos Wish 2 SHG08", "max_eSIMs": 1 },
+        { "name": "Aquos Wish3", "max_eSIMs": 1 },
+        { "name": "Aquos R8", "max_eSIMs": 1 },
+        { "name": "Aquos R8 Pro", "max_eSIMs": 1 },
+        { "name": "Aquos R7", "max_eSIMs": 1 },
+        { "name": "Aquos Zero 6", "max_eSIMs": 1 },
+        { "name": "Simple Sumaho 6", "max_eSIMs": 1 },
+    
+        { "name": "Aquos Sense8", "max_eSIMs": 1 },
+        { "name": "Aquos R9", "max_eSIMs": 1 },
+        { "name": "Aquos R9 Pro", "max_eSIMs": 1 },
+        { "name": "Aquos Sense9", "max_eSIMs": 1 },
+        { "name": "Aquos R10", "max_eSIMs": 1 },
+        { "name": "Aquos Wish5", "max_eSIMs": 1 }
+      ]
+    },    
+    {
+      "brand": "Huawei",
+      "models": [
+        { "name": "P40", "max_eSIMs": 1 },
+        { "name": "P40 Pro (no P40 Pro+)", "max_eSIMs": 1 },
+        { "name": "Mate 40 Pro", "max_eSIMs": 1 },
+
+        { "name": "Pura 70 Pro", "max_eSIMs": 1 }
+      ]
+    },
+    {
+      "brand": "Motorola",
+      "models": [
+        { "name": "Razr (2019)", "max_eSIMs": 1 },
+        { "name": "Razr 5G", "max_eSIMs": 1 },
+        { "name": "Razr 40", "max_eSIMs": 1 },
+        { "name": "Razr 40 Ultra", "max_eSIMs": 1 },
+        { "name": "Razr+", "max_eSIMs": 1 },
+        { "name": "Edge+", "max_eSIMs": 1 },
+        { "name": "Edge 40", "max_eSIMs": 1 },
+        { "name": "Edge 40 Pro", "max_eSIMs": 1 },
+        { "name": "Edge 40 Neo", "max_eSIMs": 1 },
+        { "name": "G52j 5G", "max_eSIMs": 1 },
+        { "name": "G52j 5G II", "max_eSIMs": 1 },
+        { "name": "G53j 5G", "max_eSIMs": 1 },
+        { "name": "G84", "max_eSIMs": 1 },
+    
+        { "name": "G34 5G", "max_eSIMs": 1 },
+        { "name": "G53 5G", "max_eSIMs": 1 },
+        { "name": "G53s 5G", "max_eSIMs": 1 },
+        { "name": "G53y 5G", "max_eSIMs": 1 },
+        { "name": "G54 5G", "max_eSIMs": 1 },
+    
+        { "name": "G35 5G", "max_eSIMs": 1 },
+        { "name": "G45 5G", "max_eSIMs": 1 },
+        { "name": "G55 5G", "max_eSIMs": 1 },
+        { "name": "G75 5G", "max_eSIMs": 1 },
+        { "name": "G85 5G", "max_eSIMs": 1 },
+    
+        { "name": "G56 5G", "max_eSIMs": 1 },
+        { "name": "G86 5G", "max_eSIMs": 1 },
+        { "name": "G86 Power 5G", "max_eSIMs": 1 },
+    
+        { "name": "Edge Plus 2023", "max_eSIMs": 1 },
+        { "name": "Edge 50 Fusion", "max_eSIMs": 1 },
+        { "name": "Edge 50 Pro", "max_eSIMs": 1 },
+        { "name": "Edge 50 Ultra", "max_eSIMs": 1 },
+        { "name": "Edge 50 Neo", "max_eSIMs": 1 },
+    
+        { "name": "Edge 60", "max_eSIMs": 1 },
+        { "name": "Edge 60 Fusion", "max_eSIMs": 1 },
+        { "name": "Edge 60 Pro", "max_eSIMs": 1 },
+        { "name": "Edge 60 Stylus", "max_eSIMs": 1 },
+    
+        { "name": "Razr 2022", "max_eSIMs": 1 },
+        { "name": "Razr 2023", "max_eSIMs": 1 },
+        { "name": "Razr 50", "max_eSIMs": 1 },
+        { "name": "Razr 50 Ultra", "max_eSIMs": 1 },
+        { "name": "Razr Plus 2024", "max_eSIMs": 1 },
+    
+        { "name": "Razr 2025", "max_eSIMs": 1 },
+        { "name": "Razr 60", "max_eSIMs": 1 },
+        { "name": "Razr 60 Ultra", "max_eSIMs": 1 },
+        { "name": "Razr Plus 2025", "max_eSIMs": 1 },
+        { "name": "Razr Ultra 2025", "max_eSIMs": 1 }
+      ]
+    },    
+    {
+      "brand": "Doogee",
+      "models": [{ "name": "V30", "max_eSIMs": 1 }]
+    },
+    {
+      "brand": "OnePlus",
+      "models": [
+        { "name": "11", "max_eSIMs": 1 },
+        { "name": "12", "max_eSIMs": 1 },
+        { "name": "Open", "max_eSIMs": 1 },
+        { "name": "13", "max_eSIMs": 1 },
+        { "name": "13R", "max_eSIMs": 1 },
+        { "name": "13T", "max_eSIMs": 1 }
+      ]
+    },    
+    {
+      "brand": "Samsung",
+      "models": [
+        { "name": "Galaxy Z Flip", "max_eSIMs": 1 },
+        { "name": "Galaxy Z Flip 5G", "max_eSIMs": 1 },
+        { "name": "Galaxy Z Flip3 5G", "max_eSIMs": 1 },
+        { "name": "Galaxy Z Flip4", "max_eSIMs": 1 },
+        { "name": "Galaxy Z Flip5 5G", "max_eSIMs": 1 },
+        { "name": "Galaxy Fold", "max_eSIMs": 1 },
+        { "name": "Galaxy Z Fold2 5G", "max_eSIMs": 1 },
+        { "name": "Galaxy Z Fold3 5G", "max_eSIMs": 1 },
+        { "name": "Galaxy Z Fold4", "max_eSIMs": 1 },
+        { "name": "Galaxy Z Fold5 5G", "max_eSIMs": 5 },
+        { "name": "Galaxy S20", "max_eSIMs": 5 },
+        { "name": "Galaxy S20+ 5G", "max_eSIMs": 5 },
+        { "name": "Galaxy S20 Ultra", "max_eSIMs": 5 },
+        { "name": "Galaxy S20 Ultra 5G", "max_eSIMs": 5 },
+        { "name": "Galaxy S21", "max_eSIMs": 5 },
+        { "name": "Galaxy S21+ 5G", "max_eSIMs": 5 },
+        { "name": "Galaxy S21 Ultra 5G", "max_eSIMs": 5 },
+        { "name": "Galaxy S22", "max_eSIMs": 5 },
+        { "name": "Galaxy S22+", "max_eSIMs": 5 },
+        { "name": "Galaxy S22 Ultra", "max_eSIMs": 5 },
+        { "name": "Galaxy Note 20 Ultra 5G", "max_eSIMs": 5 },
+        { "name": "Galaxy Note 20", "max_eSIMs": 5 },
+        { "name": "Galaxy S23", "max_eSIMs": 5 },
+        { "name": "Galaxy S23+", "max_eSIMs": 5 },
+        { "name": "Galaxy S23 Ultra", "max_eSIMs": 5 },
+        { "name": "Galaxy S23 FE", "max_eSIMs": 1 },
+        { "name": "Galaxy A54", "max_eSIMs": 1 },
+        { "name": "Galaxy A55s 5G", "max_eSIMs": 1 }
+      ]
+    },
+    {
+      "brand": "Planet Computers",
+      "models": [{ "name": "Gemini PDA", "max_eSIMs": 1 }]
+    },
+    {
+      "brand": "OPPO",
+      "models": [
+        { "name": "Find N2 Flip", "max_eSIMs": 1 },
+        { "name": "Find X3", "max_eSIMs": 1 },
+        { "name": "A55s 5G", "max_eSIMs": 1 },
+        { "name": "Find X5", "max_eSIMs": 1 },
+        { "name": "Find X5 Pro", "max_eSIMs": 1 },
+        { "name": "Reno 5 A", "max_eSIMs": 1 },
+        { "name": "Reno 6 Pro 5G", "max_eSIMs": 1 },
+    
+        { "name": "Find N5", "max_eSIMs": 1 },
+        { "name": "Find X8", "max_eSIMs": 1 },
+        { "name": "Find X8 Pro", "max_eSIMs": 1 },
+        { "name": "Reno 6 Pro+ 5G", "max_eSIMs": 1 },
+        { "name": "Reno13", "max_eSIMs": 1 },
+        { "name": "Reno13 F", "max_eSIMs": 1 },
+        { "name": "Reno13 F 5G", "max_eSIMs": 1 },
+        { "name": "Reno13 Pro", "max_eSIMs": 1 },
+        { "name": "Reno13 Pro 5G", "max_eSIMs": 1 },
+        { "name": "Reno14", "max_eSIMs": 1 },
+        { "name": "Reno14 5G", "max_eSIMs": 1 },
+        { "name": "Reno14 F 5G", "max_eSIMs": 1 },
+        { "name": "Reno14 F 5G/Reno14 FS 5G", "max_eSIMs": 1 },
+        { "name": "Reno14 Pro", "max_eSIMs": 1 },
+        { "name": "Reno14 Pro 5G", "max_eSIMs": 1 },
+        { "name": "Find X9", "max_eSIMs": 1 },
+        { "name": "Find X9 PRO", "max_eSIMs": 1 }
+      ]
+    },    
+    {
+      "brand": "Windows Phone",
+      "models": [
+        { "name": "Surface Duo", "max_eSIMs": 1 },
+        { "name": "Surface Duo 2", "max_eSIMs": 1 }
+      ]
+    },
+    {
+      "brand": "Hammer",
+      "models": [
+        { "name": "Blade 3", "max_eSIMs": 1 },
+        { "name": "Blade 3 5G", "max_eSIMs": 1 },
+        { "name": "Explorer Pro", "max_eSIMs": 1 },
+
+        { "name": "Hammer Blade 5G", "max_eSIMs": 1 },
+        { "name": "Hammer Construction", "max_eSIMs": 1 }
+      ]
+    },
+    {
+      "brand": "Nokia",
+      "models": [
+        { "name": "XR21", "max_eSIMs": 1 },
+        { "name": "X30", "max_eSIMs": 1 },
+        { "name": "G60 5G", "max_eSIMs": 1 }
+      ]
+    },
+    {
+      "brand": "Nuu",
+      "models": [{ "name": "Nuu Mobile X5", "max_eSIMs": 1 }]
+    },
+    {
+      "brand": "Vivo",
+      "models": [
+        { "name": "X100 Pro (Europa)", "max_eSIMs": 1 },
+        { "name": "X90 Pro (Europa)", "max_eSIMs": 1 },
+        { "name": "V40", "max_eSIMs": 1 },
+    
+        { "name": "V29", "max_eSIMs": 1 },
+        { "name": "V40 SE 5G", "max_eSIMs": 1 },
+        { "name": "X200 Pro", "max_eSIMs": 1 },
+        { "name": "Vivo X200", "max_eSIMs": 1 },
+        { "name": "Vivo X200s", "max_eSIMs": 1 }
+      ]
+    },    
+    {
+      "brand": "Asus",
+      "models": [
+        { "name": "Zenfone 12 Ultra", "max_eSIMs": 1 }
+      ]
+    },
+    {
+      "brand": "Windows Phone",
+      "models": [
+        { "name": "Surface Duo", "max_eSIMs": 1 },
+        { "name": "Surface Duo 2", "max_eSIMs": 1 }
+      ]
+    },
+    {
+      "brand": "T-Mobile",
+      "models": [
+        { "name": "REVVL 7", "max_eSIMs": 1 },
+        { "name": "REVVL 7 Pro", "max_eSIMs": 1 }
+      ]
+    },
+    {
+      "brand": "TCL",
+      "models": [
+        { "name": "TCL 40XL", "max_eSIMs": 1 },
+        { "name": "TCL 50 5G", "max_eSIMs": 1 },
+        { "name": "TCL 50 NXTPAPER 5G", "max_eSIMs": 1 },
+        { "name": "TCL 50 Pro NXTPAPER 5G", "max_eSIMs": 1 },
+        { "name": "TCL 60 XE NXTPAPER 5G", "max_eSIMs": 1 }
+      ]
+    },
+    {
+      "brand": "Alcatel",
+      "models": [
+        { "name": "Alcatel V3 Ultra", "max_eSIMs": 1 }
+      ]
+    },
+    {
+      "brand": "POCO",
+      "models": [
+        { "name": "POCO X7", "max_eSIMs": 1 }
+      ]
+    },
+    {
+      "brand": "Realme",
+      "models": [
+        { "name": "Realme 14 Pro+ 5G", "max_eSIMs": 1 },
+        { "name": "Realme HT 7 Pro", "max_eSIMs": 1 },
+        { "name": "Realme 14 5G", "max_eSIMs": 1 },
+        { "name": "Realme GT 7T", "max_eSIMs": 1 }
+      ]
+    },
+    {
+      "brand": "Zte",
+      "models": [
+        { "name": "Nubia Flip 5G", "max_eSIMs": 1 },
+        { "name": "Nubia Flip 5G S", "max_eSIMs": 1 },
+        { "name": "Nubia Flip 2 5G", "max_eSIMs": 1 }
+      ]
+    },
+    {
+      "brand": "Fairphone",
+      "models": [
+        { "name": "Fairphone 5 5G", "max_eSIMs": 1 },
+        { "name": "Fairphone4", "max_eSIMs": 1 },
+        { "name": "The Fairphone (Gen. 6)", "max_eSIMs": 1 }
+      ]
+    }
+  ]
+}

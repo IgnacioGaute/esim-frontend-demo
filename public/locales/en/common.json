@@ -1,0 +1,1042 @@
+{
+  "navbar": {
+    "plans": "Destinations and Plans",
+    "we": "About Us",
+    "login": "Login",
+    "community": "Contact",
+    "compatible": "Supported Devices",
+    "my_account": "My Account",
+    "my_esims": "My eSIMs",
+    "settings": "Settings",
+    "iconHome": "Home",
+    "iconWhatsapp": "whatsapp",
+    "iconEmail": "Contact",
+    "iconContact": "Sign In",
+    "iconCart": "Car",
+    "iconFaq": "FAQs"
+  },
+  "compatible_devices": {
+    "text_alert_warning": "Before purchasing your eSIM, make sure your phone is compatible and can install eSIMs. If you are giving an eSIM as a gift, we recommend ensuring that the recipient's device is compatible",
+    "button_title": "View list of compatible devices",
+    "tootip_button_title": "Before purchasing or gifting an eSIM, verify that the device is compatible.",
+    "modal_title": "Compatible Devices",
+    "input_placeholder": "Search your device",
+    "device_not_found": "No devices found",
+    "subtitle": "Search your brand or model to verify compatibility",
+    "noresults": {
+      "desc": "Try another brand or model. Check spaces or abbreviations."
+    },
+    "empty": {
+      "title": "There are no devices yet",
+      "desc": "When the catalog has active models, they will appear here."
+    },
+    "error": {
+      "title": "We couldn't load the catalog",
+      "retry": "Try again"
+    },
+    "help": {
+      "trigger": "FAQs",
+      "title": "Compatibility FAQs",
+      "close": "Close",
+      "q1": "How to search for compatible devices?",
+      "a1": "Enter your device model in the compatible devices search. Select your device from the dropdown list to immediately see if it is compatible with our eSIM technology.",
+      "q2": "How to interpret compatibility results?",
+      "a2": "After selecting your device, we will show whether it is eSIM compatible. A \"Compatible\" indicator means your device supports eSIM and can be used without issues. \"Not compatible\" means your device does not currently support eSIM. Also check the recommended OS versions.",
+      "q3": "Can I use my physical SIM together with the eSIM?",
+      "a3": "On many compatible devices you can use a physical SIM and an eSIM at the same time (Dual SIM). Check your exact model specs since Dual SIM availability varies by variant and region.",
+      "q4": "Do I need to enable roaming on my phone?",
+      "a4": "Yes. To get better data coverage with your eSIM, keep \"Roaming\" enabled. This does not generate unexpected charges when using Airtime's eSIM for data.",
+      "q5": "The eSIM QR code doesn’t work — what should I do?",
+      "a5": "Confirm your device supports eSIM, ensure you have a stable internet connection and that the code is still valid. If issues persist, restart your device and scan again. Contact us if you need the code to be reissued.",
+      "q6": "Do eSIMs work on smartwatches?",
+      "a6": "eSIM support on smartwatches depends on the manufacturer and model. Check the vendor’s site to see if your watch supports open eSIM profiles for standalone data."
+    }
+  },
+  "content_home": {
+    "europe": "Europe",
+    "south_america": "South America",
+    "north_america": "North America",
+    "caribbean": "Caribbean",
+    "esim_international": "Get Your eSIM Here!",
+    "welcome_message_part1": "Unleash Your Global Adventures with",
+    "welcome_message_part2": "High-Speed Data!",
+    "description": "Say goodbye to slow roaming and data blackouts.",
+    "description_part2": "offer high-speed, affordable data for your global adventures.",
+    "what_sets_us_apart": "What sets us apart",
+    "how_to_get_started": "How to get started with your eSIM Airtime Connect",
+    "accordion_section": {
+      "connectivity": {
+        "title": "Instant Connectivity:",
+        "content": "No more searching for a WIFI hot spot or a local SIM distributor. Your eSIM connects you to high speed data the moment you land"
+      },
+      "plans": {
+        "title": "Flexible Plans:",
+        "content": "Whether it's a short business trip or an extended vacation, choose a plan that matches the duration of your stay."
+      },
+      "journey": {
+        "title": "Share Your Journey:",
+        "content": "Stay in touch with loved ones or keep your business running smoothly with reliable, high-speed internet."
+      },
+      "choose": {
+        "title": "Choose Your Plan:",
+        "content": "Explore our variety of data plans and select one that fits your travel itinerary."
+      },
+      "setup": {
+        "title": "Simple Setup:",
+        "content": "Scan the provided QR code to install your eSIM and you're all set!"
+      },
+      "support": {
+        "title": "24/7 Support:",
+        "content": "Our dedicated support team is available 24/7 to assist you with any inquiries or issues."
+      }
+    }
+  },
+  "app_download_button": {
+    "download_message": "Our global journey starts now, with",
+    "download_message2": "seamless connection",
+    "download_message3": "at our fingertips. But for those who can't wait, our Android and iOS App is already Available.",
+    "android_app": "Google Play",
+    "soon_for_ios": "App Store",
+    "coming_soon": "Coming soon"
+  },
+  "popular_destinations": {
+    "heading": "Popular Destinations",
+    "subtitle": "Connect instantly worldwide",
+    "explore": "Explore →",
+    "description": "Choose your destination and a data plan according to your needs.",
+    "see_more_destinations": "See more destinations",
+    "from": "From",
+    "country_list": {
+      "US": "United States",
+      "GB": "United Kingdom",
+      "MX": "Mexico",
+      "BR": "Brazil",
+      "AR": "Argentina",
+      "PE": "Peru",
+      "CL": "Chile",
+      "ES": "Spain"
+    }
+  },
+  "footer": {
+    "navigation": "Navigation",
+    "interest": "Interest",
+    "help": "FAQ",
+    "legal": "Legal",
+    "terms": "Terms and Conditions",
+    "privacy": "Privacy Policy",
+    "made_with_love": "A product made with ❤️ by"
+  },
+  "search_bundles_input": {
+    "placeholder": "Where do you want to travel?",
+    "error": "Country not found",
+    "no_options": "Sorry, we couldn't find the country you're looking for.",
+    "unavailable_label": "(Unavailable)",
+    "unavailable_message": "This destination is currently unavailable."
+  },
+  "login_form": {
+    "welcome_back": "¡Welcome back!",
+    "enter_account_info": "Enter your account information",
+    "email_placeholder": "Enter your email address",
+    "password_placeholder": "Password",
+    "continue": "Continue",
+    "continue_with": "Or continue with",
+    "google": "Google",
+    "accept_terms": "By continuing you accept our",
+    "terms_link": "Terms and Conditions",
+    "and": "and",
+    "privacy_link": "Privacy Policy",
+    "register_prompt": "Not registered yet?",
+    "here_link": "Register here",
+    "forgot_password": "Forgot password?",
+    "errors": {
+      "email_required": "Password is required.",
+      "password_required": "Password is required."
+    }
+  },
+  "register_user": {
+    "title": "Register to AirTime Connect",
+    "first_name": "First Name",
+    "last_name": "Last Name",
+    "email": "Email",
+    "phone_code": "Phone Code (e.g., +57)",
+    "phone": "Phone",
+    "password": "Password",
+    "confirm_password": "Confirm Password",
+    "privacy_policy": "I agree to the",
+    "privacy_policy_link": "privacy policy",
+    "create_account": "Create Account",
+    "already_have_account": "Already have an account?",
+    "login_here": "Login here",
+    "name_required": "First name is required",
+    "name_min_length": "First name must be at least 4 characters",
+    "name_max_length": "First name must be at most 24 characters",
+    "name_pattern": "First name must only contain letters",
+    "last_name_required": "Last name is required",
+    "last_name_min_length": "Last name must be at least 4 characters",
+    "last_name_max_length": "Last name must be at most 24 characters",
+    "last_name_pattern": "Last name must only contain letters",
+    "email_required": "Email is required",
+    "email_pattern": "Email must be valid",
+    "phone_code_required": "Phone code is required",
+    "phone_code_pattern": "Phone code must be valid",
+    "phone_required": "Phone is required",
+    "phone_min_length": "Phone must be at least 5 characters",
+    "phone_max_length": "Phone must be at most 20 characters",
+    "phone_pattern": "Phone must only contain numbers",
+    "password_required": "Password is required",
+    "confirm_password_required": "Confirm password is required",
+    "password_match": "Passwords must match",
+    "agree_to_policy": "You must agree to the privacy policy",
+    "password_min_length": "Password must be at least 8 characters"
+  },
+  "auth_button": {
+    "user_esims": "My eSIMs",
+    "user_configuration": "Setting",
+    "user_logout": "Logout"
+  },
+  "navpage": {
+    "home": "Home",
+    "destinations": "Destinations"
+  },
+  "plan_detail": {
+    "starting_from": "Starting from: ",
+    "not_found_bundle": "We're sorry, currently we don't have data packages for this country, please check back later.",
+    "unavailable_message": "This destination is currently unavailable."
+  },
+  "plan_detail_card": {
+    "starting_from": "Starting from "
+  },
+  "planes_page": {
+    "plan_heading": "International Plans",
+    "plan_search": "Result for: ",
+    "plan_not_found": "Plan not found",
+    "plan_region": "Regional Plans",
+    "plan_no_enable": "In construction"
+  },
+  "user_dashboard": {
+    "account_info": "Account Information",
+    "edit_info": "Edit account information",
+    "button_edit": "Edit profile",
+    "cancel_edit": "Cancel",
+    "save_edit": "Save profile",
+    "update_info_notification_success": "Your information has been successfully updated.",
+    "update_info_notification_error": "Something went wrong while updating the profile, please try again.",
+    "send_email_notification_success": "Email sent successfully.",
+    "send_email_notification_error": "Something went wrong, please try again.",
+    "send_code_notification_error": "Something went wrong while verifying the code. Please try again.",
+    "name": "Name",
+    "surname": "Surname",
+    "email": "Email",
+    "phone_code": "Phone Code",
+    "phone": "Phone",
+    "save_data": "Save Data",
+    "notice": "Notice",
+    "notice_message": "Currently, it's not possible to update user data on the web. If you need help, please download our app in the ",
+    "play_store": "Play Store",
+    "or_email_us": " or email us at ",
+    "help_email": "help@airtime.cl",
+    "esim_card": {
+      "install_esim": "Install eSIM",
+      "shared_esim": {
+        "title": "Sharing is easy!",
+        "desp": "Just enter the recipient’s email to keep them connected while traveling!",
+        "desp2": "We’ll send them the eSIM along with simple instructions to load and activate it - and you’ll get a confirmation once it’s sent",
+        "note": "Note:  eSIM’s can only be activated once and on one device.  eSIM’s are non-transferable",
+        "email_required": "Email is required",
+        "email_ingress": "Enter your email address",
+        "shared_button": "Continue"
+      },
+      "detail_modal": {
+        "order_details": "Order details",
+        "purchase_date": "Purchase date",
+        "total_purchase": "Total purchase",
+        "order_id": "Order ID",
+        "iccid": "ICCID"
+      },
+      "status": {
+        "processing": "Processing",
+        "queued": "Queued",
+        "active": "Available",
+        "depleted": "Depleted",
+        "expired": "Expired",
+        "revoked": "Revoked"
+      }
+    }
+  },
+  "express_login": {
+    "or": "Or",
+    "sign_in_title": "¡Welcome Back!",
+    "sign_in_title2": "Registered users enter here with your Airtime Account",
+    "email": {
+      "title": "Enter your email to proceed with the purchase",
+      "sub_title": "It's required to send your eSIM",
+      "not_valid_email": "The email must be valid.",
+      "is_required_email": "An email is required.",
+      "button": "Continue as guest"
+    }
+  },
+  "bundle_group": {
+    "standard_unlimited_plus": "Unlimited Plus",
+    "standard_fixed": "Fixed",
+    "standard_unlimited_essential": "Unlimited Essential",
+    "standard_unlimited_lite": "Unlimited Lite",
+    "standard_long_duration": "Long Duration",
+    "standard_esim_bundles": "eSIM"
+  },
+
+  "bundles_types_description": {
+    "standard_fixed": "These bundles are supplied by multiple providers. All packages have a fixed and finite amount of data.",
+    "standard_unlimited_lite": "These bundles will provide 1GB of unthrottled data every 24 hours, once this is depleted data will be throttled to 512kbps.",
+    "standard_unlimited_essential": "These bundles will provide 1GB of unthrottled data every 24 hours, once this is depleted data will be throttled to 1.25mbps.",
+    "standard_unlimited_plus": "These bundles will provide 2GB of unthrottled data every 24 hours, once this is depleted data will be throttled to 2mbps.",
+    "standard_long_duration": "These bundles are designed to last longer periods, providing ideal options for travelers who need extended connectivity.",
+    "standard_esim_bundles": "These bundles are specifically designed for eSIM, offering a flexible solution for mobile data in multiple regions."
+  },
+  "burger_menu_drawer": {
+    "plans": "Destinations and Plans",
+    "we": "About Us",
+    "my_account": "My Account",
+    "my_esims": "My eSIMs",
+    "settings": "Settings",
+    "logout": "Logout"
+  },
+
+  "shopping_cart": {
+    "not_items_in_cart_text": "You do not have data packages added to your shopping cart yet.",
+    "add_text": "ADD TO CART",
+    "continue": "Continue",
+    "keep_shopping": "Keep shopping",
+    "cart_email": {
+      "title_1": "EXPRESS Checkout",
+      "title": "Just enter your e-mail & proceed directly to the checkout",
+      "sub_title": "(It's required so we can send your eSIM there)",
+      "not_valid_email": "The email must be valid.",
+      "is_required_email": "An email is required."
+    }
+  },
+  "duration_days": {
+    "day": "day",
+    "days": "days"
+  },
+  "contact_section": {
+    "title_form": "Contact Form",
+    "desp_form": "Complete the form and we will get in touch with you",
+    "label_name": "Full name",
+    "label_email": "Email address",
+    "label_phone": "Phone",
+    "label_subject": "Subject",
+    "label_product": "Subject",
+    "optional_tag": "Optional",
+    "required_tag": "Required",
+    "submit": "Submit inquiry",
+    "valid_title": "Incomplete form",
+    "valid_desp": "You must complete the form.",
+    "success_title": "Email sent",
+    "success_desp": "We have received your inquiry. We will contact you shortly.",
+    "err_title": "Email not sent",
+    "err_desp": "If the error persists, please try again later.",
+    "checkbox": "I agree to the terms and conditions and consent to receive communications and badges."
+  },
+
+  "help_section": {
+    "download_pdf": {
+      "title": "Download PDF with Installation Instructions",
+      "content": "Download the PDF with eSIM installation instructions.",
+      "download_here": "Download here"
+    },
+    "help": "FAQ",
+    "how_to_know_esim_enabled": "How do I know if my phone supports eSIM?",
+    "how_to_know_esim_enabled_video_url": "https://esimvids.blob.core.windows.net/esimvids/¿Cómo se si mí teléfono está habilitado_ (iPhone).mov",
+    "how_to_know_esim_enabled_video_url2": "https://esimvids.blob.core.windows.net/esimvids/How do I know if my phone is enabled for eSIM_.mov",
+    "view_list_of_devices": "See the list of devices at the bottom of the document.",
+    "ios_version_requirement": "iOS version must be updated to 14.1 or later. Android requirements _____",
+    "how_to_setup_esim": "How to Set Up eSIM",
+    "scan_qr_code": "1. Scan the QR code",
+    "start_and_confirm_download": "2. Start and confirm the download, choose a name for the data plan (we recommend calling it Airtime).",
+    "select_data_only_option": "3. Select the 'data only' option for the new data plan. This change will NOT affect your original SIM card. WhatsApp and social networks",
+    "how_to_activate_android_esim": "How to Activate eSIM on Android?",
+    "open_settings_connections": "1. Check that the new signal icon on your phone has at least one bar (top right corner).",
+    "select_new_esim": "2. Settings > 'Connections' > 'SIM manager'.",
+    "turn_on_data_roaming": "3. Ensure your new plan is activated and selected as the preferred SIM for mobile data.",
+    "how_to_know_connected": "How do I know if I'm connected to my eSIM?",
+    "check_signal_icon": "iOS version must be updated to 14.1 or later. Android requirements _____",
+    "check_new_plan": "2. Settings > 'Connections' > 'SIM manager'.",
+    "verify_new_plan": "3. Verify that your new plan is activated and selected as the preferred SIM for mobile data.",
+    "why_esim_not_activating": "Why is my eSIM not activating?",
+    "ensure_stable_internet": "Ensure you have a stable internet connection throughout the procedure.",
+    "can_use_main_plan": "Can I continue using my main plan/number?",
+    "yes_but_roaming_charges": "Yes, but calls will be charged as roaming. For free calls, use WhatsApp, FaceTime, etc.",
+    "can_use_esim_different_devices": "Can I use eSIM on different devices?",
+    "no": "No.",
+    "does_esim_affect_performance": "Does eSIM technology affect device performance?",
+    "no_performance_effect": "No, it's exactly the same as a traditional SIM.",
+    "what_happens_if_device_lost": "What happens to my eSIM if I lose my device?",
+    "what_happens_if_device_lost_text": "In the case of needing a change of device, SIMs are not transferred. However, they can be recovered by contacting the corresponding provider.",
+    "what_happens_if_device_lost_text_video_url": "https://esimvids.blob.core.windows.net/esimvids/What happens if I lose my mobile device_.mov",
+    "esims_not_transferable": "eSIMs are not transferable.",
+    "are_esims_compatible_with_watches": "Are eSIMs compatible with watches?",
+    "yes_if_watch_compatible": "Yes, if the watch is compatible with eSIM technology.",
+    "can_connect_via_esim_on_plane_or_boat": "Can I connect to the internet using eSIM on planes or boats?",
+    "no_cannot_connect": "No, it's not possible.",
+    "list_team_enabled": "View the list of enabled devices:",
+    "list_team_enabled_a": "iOS must be updated to 14.1 or later.",
+    "list_team_enabled_b": "Android 10 or later.",
+    "list_team_enabled_ios": "Settings > General > About > Carrier Lock. If you see “No SIM restrictions,” your phone is unlocked and ready to use an eSIM. If it says “SIM card locked,” the device does not work. Check the eSIM QR code issue, what to do at the end of this document.",
+    "list_team_enabled_android": "Go to Settings or Configuration > Connections > Mobile Networks > Network Operators > Turn off Automatic Selection to see available operators. Note: If you only see your operator's name, your phone is locked. If you can choose from multiple operators, your phone is unlocked and you can use your eSIM without any problems.",
+    "list_team_enabled_note": "If not, how to unlock a mobile compatible with eSIM?",
+    "list_team_enabled_note_text": "If it is compatible and locked, you must contact your original operator and request to unlock the phone. This is done quickly and free of charge. Once your phone is unlocked, you can set up your eSIM. If the issue is with the code and not the device, check",
+    "note_frecuently": "The eSIM QR code doesn't work, what should I do at the end of this?",
+    "how_install_activate_esim": "How to Install & Activate the eSIM?",
+    "install": "Install",
+    "two_form": "There are two ways",
+    "how_install_activate_esim_a": "Scan the QR code, start and confirm the download, choose a name for the data plan, we recommend calling it 'Airtime'. Choose the new data plan as the 'data-only' option. This change does NOT affect your original SIM. WSP, and social networks.",
+    "how_install_activate_esim_b": "Go to Settings or Configuration > Mobile Data or Cellular Network > Add eSIM or Add eSIM > Use QR code > Scan the QR code or Enter details manually > Next > Continue with activation.",
+    "activate": "Activate",
+    "how_install_activate_esim_a2": "Settings or Configuration > Mobile Data or Cellular Network > Select your Airtime eSIM > Enable data roaming.",
+    "how_install_activate_esim_android_a": "Settings > Connections > SIM Manager > Select your Airtime eSIM and check if it's active > Go back to Connections > Mobile Networks > Enable data roaming.",
+    "how_install_activate_esim_android_a2": "Go to Settings or Configuration > Mobile Data or Cellular Network > Select your Airtime eSIM > Enable data roaming.",
+    "how_install_activate_esim_note": "If you installed your eSIM before your trip, make sure to turn off data roaming until you're at your destination to avoid unexpected data usage.",
+    "how_install_activate_esim_note2": "You can wait until you arrive in the country to install your eSIM, but remember you'll need a Wi-Fi connection to complete the installation.",
+    "note": "note",
+    "remember": "Remember",
+    "can_use_esim": "Can I use my SIM alongside the eSIM?",
+    "can_use_esim_text": "YES! iPhone and Android: Set up your Airtime eSIM for data and your SIM for calls.",
+    "can_use_esim_ios": "Go to Settings > Mobile Data > Ensure both your SIM and eSIM are active > Select Default Line or Default Voice Line > Choose your personal line > Go back to Mobile Data > Tap Mobile Data and select your Airtime eSIM > Turn off the data switch option.",
+    "can_use_esim_android": "Go to Settings > Connections > SIM Manager > Ensure both your SIM and eSIM are active > For Calls, confirm that your personal SIM is selected > Choose Mobile Data and select your Airtime eSIM > Turn off the Data and Backup Call switch.",
+    "can_use_esim_note": "In both cases, turn off the 'Data Switch' option to prevent automatic switching between SIMs based on signal strength.",
+    "when_my_data_plan_start": "When does my data plan start?",
+    "when_my_data_plan_start_text": "Your plan activates immediately when you connect your eSIM to any compatible network. For example, if you bought a 1-day plan and activated it at 10 a.m., it will remain active for a full 24 hours, ending at 10 a.m. the next day.",
+    "when_receive_my_esim": "When will I receive my eSIM?",
+    "when_receive_my_esim_text": "Once you purchase your eSIM, you'll receive a confirmation email with the QR code for activation immediately. Please note that once your eSIM is purchased, it is non-refundable.",
+    "when_receive_my_esim_video_url": "https://esimvids.blob.core.windows.net/esimvids/When will I receive my E-SIM_.mov",
+    "how_my_number_in_WhatsApp": "How do I keep my number on WhatsApp?",
+    "how_my_number_in_WhatsApp_text": "You don't need to configure anything. If you don't activate a new number on WhatsApp, you will always keep your old one.",
+    "how_my_number_in_WhatsApp_video_url": "https://esimvids.blob.core.windows.net/esimvids/Will I lose access to my WhatsApp_.mov",
+    "what_speed_will_have": "What speed will I have?",
+    "what_speed_will_have_text": "In most cases, your Airtime eSIM offers maximum speed coverage (4G LTE like any local data line). However, please note that in areas with poor coverage, your phone may connect at lower speeds.",
+    "can_call_sms_my_esim": "Can I make calls and send SMS with my eSIM?",
+    "can_call_sms_my_esim_text": "Airtime eSIMs only include data in the destination country; they do not allow local or international calls unless using VOIP apps like WhatsApp or Skype, which use your data plan. Airtime eSIMs are for data use only, please set up your eSIM as a data plan on your device.",
+    "can_use_my_sim_card_esim": "Can I use my physical SIM card alongside the eSIM?",
+    "can_use_my_sim_card_esim_text": "Yes, BUT note that if you keep your physical SIM active, your operator may charge roaming fees for receiving or making calls and SMS.",
+    "can_use_my_sim_card_esim_ios": "Go to Settings > Mobile Data > Ensure both your SIM and eSIM are active > Select Default Line or Default Voice Line > Choose your personal line > Go back to Mobile Data > Tap Mobile Data and select your Airtime eSIM > Turn off the data switch option.",
+    "can_use_my_sim_card_esim_android": "Go to Settings > Connections > SIM Manager > Ensure both your SIM and eSIM are active > For Calls, confirm that your personal SIM is selected > Choose Mobile Data and select your Airtime eSIM > Turn off the Data and Backup Call switch.",
+    "can_use_my_sim_card_esim_note": "Set up your Airtime eSIM for data and your SIM for calls. In both cases, turn off the 'Data Switch' option to prevent automatic switching between SIMs based on signal strength.",
+    "should_activate_roaming_my_phone": "Should I activate roaming on my phone?",
+    "should_activate_roaming_my_phone_text": "Yes, to get better coverage with your eSIM, you should keep 'Mobile Data Roaming' or 'Roaming' enabled. Please note that using this option does not incur extra charges as long as your Airtime eSIM is set up for data usage.",
+    "what_my_data_validity_days": "What happens if I run out of data or validity days?",
+    "what_my_data_validity_days_text": "Once the data plan is exhausted, either through data consumption or expiration of validity days, the eSIM will stop working and the internet connection will be cut off.",
+    "how_install_your_manually": "How to install your eSIM manually?",
+    "how_install_your_manually_iphone1": "Go to Settings or Configuration > Cellular Network or Mobile Data > Add or Add eSIM and choose to use the QR code. Then tap on Enter Details Manually and copy and paste the SM-DP address and activation code. Finally, tap Next, wait a few minutes, then continue > Configure > follow the steps 'how to install'.",
+    "can_continue_use_my_primary_number": "Can I continue using my main plan/number?",
+    "can_continue_use_my_primary_number_text": "100%! But calls will incur roaming charges. To make free voice calls, use WhatsApp, FaceTime, etc.",
+    "why_esim_not_activating_text": "After acquiring and verifying the compatibility of the eSIM with our mobile device, we must scan the QR code with the device where we want the eSIM. WARNING: This code can only be scanned once. Ensure you have a stable network connection throughout the process, and you should be good to go! If problems persist after following these steps, contact us at",
+    "email_support": "info@airtime.cl",
+    "What_security_available_esims": "What security measures do eSIMs have?",
+    "What_security_available_esims_text": "They have the same security measures as physical SIMs. However, it is important to note that the information stored on the SIMs/eSIMs is not personal, but rather the provider's information.",
+    "could_my_internet_my_airtime_esim": "Could my internet connection with my Airtime eSIM slow down?",
+    "could_my_internet_my_airtime_esim_text": "In rare cases, yes. Operators have an international measure called Fair Usage Policy (FUP). This measure applies for up to one (1) day to control internet usage and ensure optimal connection for all users. This is unrelated to Airtime! But don't worry! If this measure is applied to you, it will be removed the next day, and you will regain the original speed of your plan.",
+    "can_share_data_with_devices": "Can I share data with other devices?",
+    "can_share_data_with_devices_text": "Yes, in some countries, you can share up to 500MB of data per day between devices by creating a Wi-Fi connection using your smartphone. Check your device instructions for guidance on how to set up a Wi-Fi hotspot.",
+    "can_use_esim_different_devices_text": "No, as it can only be activated once and on one device. eSIMs are non-transferable.",
+    "deleted_code_what": "I deleted or lost the QR code of my eSIM, what should I do?",
+    "deleted_code_what_text1": "Don't worry! Contact us by email at",
+    "deleted_code_what_text2": "or through the chat",
+    "deleted_code_what_text3": "and we will resend the code.",
+    "deleted_code_what_video_url": "https://esimvids.blob.core.windows.net/esimvids/I deleted or lost the QR eSIM.mov",
+    "phone_support": "+56993335501",
+    "compatibility_eWatches": "Are eSIMs compatible with e-watches?",
+    "compatibility_eWatches_text": "If you have an e-watch compatible with eSIM technology, it can be used. However, since it doesn't have a camera, installation must be done manually using the activation code.",
+    "conection_internet_mode": "Can I connect to the internet via eSIM on a plane or boat?",
+    "conection_internet_mode_text": "If you're within the range of a signal antenna, yes, you can. But if not, it won't be possible.",
+    "codeQR_not_funct": "The eSIM QR code doesn't work, what should I do?",
+    "codeQR_not_funct_text": "If your eSIM QR code doesn't work during installation and you experience errors, these could be due to compatibility issues, operator restrictions, network connection, or configuration. Here we will explain the most common errors, their causes, and how to effectively resolve them.",
+    "codeQR_not_funct_iphone1": "This code is no longer valid",
+    "codeQR_not_funct_iphone1_text": "If you get the message 'Cannot add eSIM: This code is no longer valid' when installing your eSIM, it could be that the Wi-Fi network you're connected to is unstable, or the installation may have already been completed on your device. Follow these steps to fix it:",
+    "codeQR_not_funct_iphone1_a": "Connect to a stable Wi-Fi network to ensure continuous internet access, which is essential for scanning the QR code correctly.",
+    "codeQR_not_funct_iphone1_b": "Check on your device if the eSIM has already been installed. If you see an icon like this: '!!!!' (the network) at the top of your screen, the installation is likely complete and you just need to activate it.",
+    "codeQR_not_funct_iphone2": "If you receive the message 'Cannot activate eSIM' when installing your eSIM on iPhone, it may be that the QR code is misprinted or your iPhone is locked by your operator.",
+    "codeQR_not_funct_iphone3": "If you receive the message 'eSIM not compatible' when installing your eSIM on iPhone, your iPhone may be locked by your operator.",
+    "codeQR_not_funct_note": "If your phone is locked by your operator, how to unlock a mobile?",
+    "codeQR_not_funct_note_text": "If it's compatible and locked, you need to contact your original operator and request to unlock the phone. This is done quickly and free of charge. Once your phone is unlocked, you can configure your eSIM. If the issue is with the code and not the device",
+    "FAQs": "Frequently Asked Questions",
+    "compatibility_faq_title": "Compatible devices",
+    "compatibility_search_question": "How to search for compatible devices?",
+    "compatibility_search_answer": "Enter your device model in the search bar of our compatibility page. Select your device from the drop‑down list to see immediately whether it supports our eSIM technology.",
+    "compatibility_interpret_question": "How to interpret compatibility results?",
+    "compatibility_interpret_answer": "After selecting your device, we display whether it is compatible with eSIM. A \"Compatible\" indicator means your device supports eSIM and can be used without issues. \"Not compatible\" means your device does not yet support eSIM. Please also check the recommended operating system versions.",
+    "how_buy_esim_android_question" : "How buy esim android?",
+    "how_buy_esim_question" : "How buy esim?",
+    "how_buy_esim_iphone_question" : "How buy esim iphone?",
+    "what_is_esim_question": "What is esim?"
+
+  },
+  "unlimited_data": {
+    "unlimited": "Unlimited data",
+    "sort_none": "Unsorted",
+    "sort_by": "Sort by",
+    "sort_days": "Sort by days",
+    "sort_price": "Sort by price",
+    "asc": "Ascendant",
+    "desc": "Descendant",
+    "unlimited_tab": "Unlimited Daily Data",
+    "unlimited_plus": "Unlimited Plus data",
+    "limited": "Limited data",
+    "all_plan": "All plans",
+    "long_duration": "Long Duration",
+    "data_plans": "GB data",
+    "not_bundles": "We have no bundles available.",
+    "regional_plans_available": "Regional plans available",
+    "multinational_plans_available": "Plans with roaming available",
+    "available_plans_country": "View all available plans for this country",
+    "here": "Here"
+  },
+  "roaming": {
+    "roaming_text": "Roaming not available",
+    "roaming_in": "Roaming in ",
+    "roaming_out": "countries"
+  },
+  "dashboard_esim": {
+    "header": "My eSIM",
+    "no_esims": "You do not have esims purchased yet"
+  },
+  "esim_card_detail_consume_chart": {
+    "no_data": "Sorry, we can't get the consumption data, please try again.",
+    "total_data": "Total data",
+    "used_data": "Used data",
+    "remaining_data": "Remaining data"
+  },
+  "esim_card_detail": {
+    "field_copied": "copied to clipboard",
+    "copied_to_clipboard": "Copied to clipboard",
+    "installation_data": "Installation data",
+    "with_qr": "with QR"
+  },
+  "bundle_details": {
+    "for": "for",
+    "shared_info": "Give your eSIM to someone special.",
+    "included_countries": "Included countries",
+    "data": {
+      "field": "Data",
+      "value": "Unlimited"
+    },
+    "validity": {
+      "field": "Validity",
+      "is_day": "Day",
+      "is_days": "Days"
+    },
+    "red": {
+      "field": "Red"
+    },
+    "roaming": {
+      "field": "Roaming",
+      "is_valid": "Yes",
+      "is_not_valid": "No"
+    },
+    "utils": {
+      "quick_setup": "• Quick and easy setup.",
+      "no_additional_charges": "• No additional charges.",
+      "immediate_delivery": "• Immediate delivery.",
+      "share_internet": "• You can share internet with your friends.",
+      "keep_apps_number": "• You can keep your WhatsApp and other IM Apps number.",
+      "compatibility_esim": "• Compatible with all smartphones with eSIM technology",
+      "connect_social": "• Keep All Your social networks active just like at home",
+      "recieve_all_sms": "• Receive call and SMS just like at home",
+      "unlimited": "Unlimited: these packages will provide 1 GB of unrestricted data every 24 hours; once depleted, data will be limited to 512 kbps",
+      "unlimited_plus": "Unlimited Plus: These packages will provide 2 GB of unrestricted data every 24 hours; once exhausted, data will be limited to 2 Mbps.",
+      "check_compatibility": "Check compatibility"
+    }
+  },
+  "terms_and_conditions": {
+    "title": "Terms and Conditions",
+    "1": {
+      "title": "VALIDITY OF GENERAL TERMS AND CONDITIONS",
+      "content": "The following Terms and Conditions shall apply to all services provided by Airtime Technologies Chile Spa, hereinafter Airtime Connect, in relation to the resale of prepaid eSIMs.",
+      "content_one": "The following Terms and Conditions are provided on the website: ",
+      "content_two": "Airtime Connect may accept variant clauses only in the case of an explicit agreement in writing."
+    },
+    "2": {
+      "title": "DESCRIPTION OF SERVICE",
+      "subsections": {
+        "1": {
+          "title": "RESALE of eSIM",
+          "content_one": "Airtime Connect resells prepaid eSIMs to its customers and users worldwide. The Customer registers and purchases their eSIM cards on the website ",
+          "content_two": "and/or on the Airtime Connect application.",
+          "content_three": "Our payments are processed by PayPal",
+          "content_four": "and Stripe",
+          "content_five": "with a credit card alias (virtual credit card imprint)."
+        },
+        "2": {
+          "title": "REGISTRATION TO USE AIRTIME CONNECT SERVICES",
+          "content_one": "The Customer must accept the General Terms and Conditions to use Airtime Connect services.",
+          "content_two": "The customer provides directly or through the service provider (Hotel, Travel Agency, etc.) on the web browser ",
+          "content_three": "the following information: Name, Last Name, Address (billing address), Email Address."
+        },
+        "3": {
+          "title": "CONNECTION COMMITMENTS",
+          "content": "Airtime Connect will make every reasonable effort to provide quality service to the Customer. However, Airtime Connect does not guarantee that the service will not be interrupted, will be timely and secure, or free from faults."
+        },
+        "4": {
+          "title": "CUSTOMER COMMITMENTS",
+          "content_one": "By using the Equipment or Services provided by Airtime Connect, the Customer shall not engage in any action that is abusive, illegal, or fraudulent, which causes harm or damage to the Network.",
+          "content_two": "In case the Customer breaches its obligations under art. 2.4, Airtime Connect may suspend the use of the Service by the Customer.",
+          "content_three": "During any suspension period, the Customer shall continue to pay all Charges due under this Agreement with respect to the suspended Services."
+        },
+        "5": {
+          "title": "DEVICE COMPATIBILITY",
+          "content_one": "The Customer is responsible for ensuring that their device is compatible with eSIM and unlocked on the network. Device compatibility may depend on the carrier and country of origin; the Customer should consult the list of eSIM-compatible devices provided before, during, or after purchase.",
+          "content_two": "By checking the box confirming that the Customer's device is eSIM-compatible, the Customer will be responsible for the accuracy of the information provided.",
+          "content_three": "The list of eSIM compatibility is not exhaustive, meaning that it may still be necessary to add recently announced eSIM-compatible devices."
+        }
+      }
+    },
+    "3": {
+      "title": "BEGINNING, DURATION, AND TERMINATION OF CONTRACT",
+      "content_one": "The service contract between Airtime Connect and the Customer begins upon completing the order on the website",
+      "content_two": " or through the Airtime Connect application.",
+      "content_three": "Activation of the eSIM and acknowledgment of the Activation Policy are the responsibility of the Customer."
+    },
+    "4": {
+      "title": "CHARGE AND PAYMENTS",
+      "subsections": {
+        "1": {
+          "title": "PAYMENT TERMS",
+          "content_one": "The payment methods accepted for Airtime Connect services are credit/debit card, PayPal, WebPay, and Stripe.",
+          "content_two": "Payment currency is in US dollars ($). Credit card transactions will be processed and secured by Airtime Connect's providers, PayPal,",
+          "content_three": "and Stripe."
+        },
+        "2": {
+          "title": "USAGE CHARGES",
+          "content": "Airtime Connect states that all Charges include VAT unless otherwise specified. The Customer shall have no right to offset any claims against Airtime Tech Global except where the Customer's claims are indisputable or have been confirmed by final court judgment."
+        }
+      }
+    },
+    "5": {
+      "title": "DELIVERY",
+      "content_one": "The customer will immediately see the purchased eSIM in the 'My eSIM' tab on the Airtime Connect website",
+      "content_two": "and/or in the Airtime Connect application. The customer will receive a confirmation email after purchase. All information for installing the eSIM will be available only in the user's Airtime Connect account or in the Airtime Connect application."
+    },
+    "6": {
+      "title": "REFUND / CANCELLATION / MODIFICATION POLICY",
+      "content": "The Customer has the right to request a refund or replacement of the eSIM if the eSIM cannot be installed and used due to an Airtime Connect technical issue.",
+      "subsections": {
+        "1": {
+          "title": "REFUNDS AND CANCELLATION"
+        },
+        "1-1": {
+          "title": "REFUND OR CANCELLATION POLICY",
+          "content": "A refund request can be made within thirty (30) days from the purchase date when activation is no longer possible after extensive troubleshooting."
+        },
+        "1-2": {
+          "title": "COOPERATION TO RESOLVE THE ISSUE",
+          "content": "Customer cooperation is required to promptly resolve the issue for a refund to be granted."
+        },
+        "1-3": {
+          "title": "VALIDITY PERIOD",
+          "content": "Each data package has its own validity period. No refunds of any kind will be offered for remaining data when the validity period expires."
+        },
+        "1-4": {
+          "title": "COMPENSATION",
+          "content": "No refunds or compensation of any kind will be issued due to alternative phone charges, alternative SIM cards, alternative providers, hotel phones, or other charges not directly related to the Customer's Airtime Connect eSIM account."
+        },
+        "1-5": {
+          "title": "FRAUDULENT PURCHASES",
+          "content": "Airtime Connect reserves the right to reject any form of refund if there is evidence of abuse or violation of our Terms and Conditions or any fraudulent activity related to the use of Airtime Connect products and services."
+        },
+        "1-6": {
+          "title": "UNAUTHORIZED PURCHASES",
+          "content": "The case will be subject to investigation and approval before any refund is processed. Airtime Connect reserves the right to suspend any account associated with fraudulent activity."
+        },
+        "1-7": {
+          "title": "ACCIDENTAL PURCHASES",
+          "content": "Once the Customer installs the eSIM, it will be considered used. No refunds will be offered."
+        },
+        "1-8": {
+          "title": "INCORRECT CHARGES",
+          "content": "If the Customer reasonably and in good faith disputes a bill or part thereof, the Customer must notify Airtime Connect of such dispute within twelve (12) days of receipt of the bill, providing details of why the invoiced amount is incorrect and, if possible, how much the Customer believes is owed."
+        },
+        "1-9": {
+          "title": "REPLACEMENTS",
+          "content": "eSIMs purchased exclusively with coupon/discount codes obtained with vouchers can be replaced within 30 days from the purchase date."
+        },
+        "1-10": {
+          "title": "OTHER REASONS",
+          "content": "If the refund request does not fall within the above, we will investigate the request on a case-by-case basis. If the refund is approved, a processing fee may apply. The maximum credit refund a Customer can request must be equal to or less than the total amount paid. 6.1.12."
+        },
+        "1-11": {
+          "title": "USE OF COUPON OR DISCOUNT CODE",
+          "content_one": "The coupon or discount code is a credit reward system created exclusively for Airtime Connect that grants a 5% refund as a coupon or discount code to the user's Airtime Connect account.",
+          "content_two": "Customers can earn coupons or discount codes as a reward for purchases paid by credit/debit card, PayPal, Google Pay, Apple Pay, and Stripe.",
+          "content_three": "Customers cannot earn coupons or discount codes if a discount or reward is applied in reference to the purchase.",
+          "content_four": "Customers can pay with a coupon or discount code only for their purchases or combine it with Credit/Debit Card, PayPal, Google Pay, Apple Pay, and Stripe.",
+          "content_five": "In a combined payment, the coupon or discount code reward is proportional to the amount paid by Credit/Debit Card, PayPal, Google Pay, Apple Pay, and Stripe.",
+          "content_six": "Any existing coupon or discount code in a Customer's account is not convertible to any other form of credit.",
+          "content_seven": "Any purchase made with a coupon or discount code will always be credited to the Customer's Airtime Connect account as a coupon or discount code.",
+          "content_eight": "Any coupon or discount code earned or to be earned in a Customer's account is not transferable to any other Airtime Connect account."
+        },
+        "1-12": {
+          "title": "REFUND PROCESS",
+          "content_one": "To request a refund, please contact the Airtime Connect support team through the Contact Us page or send a message to support@airtime.cl.",
+          "content_two": "Please note that our refund policy mentioned above will apply.",
+          "content_three": "Depending on the nature of the issue, Customers may be asked for additional information to support their refund request, such as screenshots of device settings for technical issues or details of why the billed amount is incorrect and, if possible, how much the Customer believes is owed, etc.",
+          "content_four": "Refer to section 6.1.2 of this document for refunds related to technical issues. Customers will have the option to refund credit through their original payment method or as a coupon or discount code issued to their account. (See 6.1.12.6 for coupon or discount code purchases).",
+          "content_five": "Refund to the original method: Once a refund is approved and issued, it may take up to thirty (30) business days to appear on a statement, depending on the bank.",
+          "content_six": "This is unrelated to Airtime Tech Global or its providers.",
+          "content_seven": "MODIFICATION",
+          "content_eight": "Airtime Connect's eSIM data packages are offered as-is and cannot be further modified or customized based on individual requests once purchased."
+        }
+      }
+    },
+    "7": {
+      "title": "LIABILITY AND WARRANTY",
+      "content": "Airtime Connect shall not be liable for damages arising from the lack of constant availability of the proposed service. Airtime Connect does not guarantee continuous availability of the network service. For any request, please email support@airtime.cl."
+    }
+  },
+  "terms_of_service": {
+    "title": "Terms of Service",
+    "introduction": "Thank you for selecting Airtime Connect! This Terms of Service (“Terms”) and the Privacy Policy (collectively, “Agreement”) are binding and governs the relationship between the Account Holder (“you” or “Account Holder”) and Airtime Technologies Chile Spa. (“Airtime Tech Global”) – these Terms are as follows:",
+    "definitions": {
+      "title": "Terms of Service",
+      "account_holder": "“Account Holder” means the person who has opened an account with Airtime Connect and has or is about to associate a valid Airtime Connect Product, such as the Airtime Connect SIM, with that account.",
+      "esim": "“eSIM” means embedded SIM in your device that uses Airtime Connect Services.",
+      "sim": "“Airtime Connect SIM” or “SIM” means the roaming SIM card offered by Airtime Connect;",
+      "app": "“Airtime Connect Application” or “Airtime Connect App” means the proprietary software application offered by Airtime Connect;",
+      "products": "“Airtime Connect Products” means, collectively, “Airtime Connect SIM”, “Airtime Connect Application”, “Mobile Hotspot”, “eSIM” and any Airtime Connect services or products offered for sale;",
+      "intellectual_property": "“Intellectual Property Rights” means all of the following rights, collectively or individually and irrespective of whether registered or otherwise formalized, that may currently exist or may thereafter arise or be created anywhere in the world: (i) rights associated with works of authorship, including, without limitation, exclusive exploitation rights, copyrights, designs, benefits of moral rights, and mask work rights. (ii) trademarks, service marks, trade dress, logos, trade names, domain names, and corporate names, together with all translations, adaptations, derivations, and combinations thereof and including all goodwill associated therewith. (iii) trade secrets and know-how. (iv) industrial property rights and all rights associated with patents, patent applications, provisional applications, continuations, continuations-in-part, re-examination certificates, utility models, invention registrations, and invention disclosures. (v) other proprietary rights of every kind, including, without limitation, Confidential Information, rights, interests, and authorities existing pursuant to assignments, contracts, licenses, express or implied, and license registrations; and (vi) rights in or relating to applications, filings, registrations, renewals, extensions, derivatives, modifications, enhancements, combinations, divisions, reissues, and the like for any of the rights referred to in (i) through (v) of this definition;",
+      "hotspot": "“Mobile Hotspot” means the portable mobile Wi-Fi router offered by Airtime Connect;",
+      "operator": "“Participating Member Operator” means each of the operator partners of Airtime Connect in whose networks the Airtime Connect SIM may be used by the Account Holder;",
+      "services": "“Service(s)” or “Airtime Connect Service(s)” means Airtime Connect data plan(s) and any other data service provided and sold to the Account Holder;",
+      "top_up": "“Top-Up” means the purchase of a Service by the Account Holder for additional data usage with the SIM/eSIM."
+    },
+    "service_description": {
+      "title": "Service Description",
+      "content": "Airtime Connect Products, including the SIM, are sold to Account Holders on a pre-paid basis. Airtime Connect Products are sold in the following categories: (i) Airtime Connect SIM; (ii) Airtime Connect Application; (iii) Mobile Hotspot; (iv) eSIM; and (v) Airtime Connect Services. Airtime Connect Products are subject to the terms and conditions specified in this Agreement.",
+      "overview": "These Terms govern the sale and use of Airtime Connect Products.",
+      "age_restriction": "Airtime Connect Products, including the SIM, may only be sold to persons 18 years old and above.",
+      "account_requirement": "An account must have a valid SIM/eSIM associated with it. Accounts with unconfirmed email addresses will be deleted in 30 days of opening the account.",
+      "data_requirement": "The SIM is not preloaded with data and a Service must be purchased in order to use data with the SIM.",
+      "non_returnable": "The SIM and any Top-Up once sold cannot be returned to Airtime Connect and the cost of the SIM and any unused usage will not be refunded by Airtime Connect, regardless of whether the card and/or Top-Up plan have been activated. Airtime Connect shall not, in any circumstance, be required to refund any balance remaining in the Service or in any Top-Up purchased by the Account Holder.",
+      "responsibility": "The Account Holder shall be fully responsible for the use of the SIM/eSIM and under no circumstances shall Airtime Connect be liable for any loss, expenses, or damages incurred or suffered by a Account Holder resulting from the Account Holder’s misuse or non-conforming use of the SIM/eSIM and/or Airtime Connect Services.",
+      "non_transferable": "An Account Holder’s SIM and any Top-Up is non-transferable.",
+      "data_usage_only": "The SIM only allows for ‘data usage’ as defined by the Global System for Mobile Association (GSMA). All other services, including voice calls, SMS, and MMS cannot be made with the SIM.",
+      "device_requirement": "The SIM only works on unlocked devices and Airtime Connect devices, which can use the Airtime Connect Access Point Name (APN). For device configuration, please read our FAQ.",
+      "data_plan": "Certain activated data plans of a limited number of destination countries may allow for the remaining data to be used upon entry in the United States provided that the activated data plan has not expired. If your destination country is one of the few that falls under this provision, the “Review Order” will indicate such allowance. The destination countries that fall under this provision are subject to change without notice.",
+      "inactive_accounts": "For the protection of the Account Holder and per our data retention compliance, Airtime Connect reserves the right to remove accounts that are inactive for over 18 months from their last activity; Airtime Connect also reserves the right to delete any account and its associated data if no SIM is registered to the account within 30 days after the account has been opened. Upon deletion of Account Holder’s inactive account, Account Holder may open a new account provided that the Account Holder has a new SIM/eSIM."
+    },
+    "online_purchase_or_top_up": {
+      "title": "Online Purchase or Top-Up:",
+      "authorization": "The Account Holder, by making his first online purchase or Top-Up transaction for a Airtime Connect SIM, consents and authorizes Airtime Connect to automatically debit the credit card (or other authorized payment method) used for the first purchase or Top-Up by the Account Holder for any future purchases or Top-Up of the same SIM.",
+      "currency": "The default transaction currency for the SIM shall be US Dollars or the displayed currency at the point of sale."
+    },
+    "no_warranties": {
+      "title": "No Warranties:",
+      "disclaimer": "ALL PRODUCTS AND/OR SERVICES PROVIDED BY AIRTIME CONNECT HEREUNDER ARE PROVIDED “AS IS” AND “WITH ALL FAULTS,” AND AIRTIME CONNECT EXPRESSLY DISCLAIMS ALL OTHER WARRANTIES OF ANY KIND OR NATURE, WHETHER EXPRESS, IMPLIED OR STATUTORY, INCLUDING, BUT NOT LIMITED TO, ANY WARRANTIES OF OPERABILITY, CONDITION, TITLE, NON-INFRINGEMENT, NON-INTERFERENCE, QUIET ENJOYMENT, VALUE, ACCURACY OF DATA, OR QUALITY, AS WELL AS ANY WARRANTIES OF MERCHANTABILITY, SYSTEM INTEGRATION, WORKMANSHIP, SUITABILITY, FITNESS FOR A PARTICULAR PURPOSE, OR THE ABSENCE OF ANY DEFECTS THEREIN, WHETHER LATENT OR PATENT.",
+      "high_risk_activities": "THE PRODUCTS AND SERVICES PROVIDED BY AIRTIME CONNECT HEREUNDER ARE NOT FAULT-TOLERANT AND ARE NOT DESIGNED, MANUFACTURED OR INTENDED FOR USE AS ON-LINE CONTROL EQUIPMENT IN HAZARDOUS ENVIRONMENTS REQUIRING FAIL-SAFE PERFORMANCE, EXAMPLES SUCH AS IN THE OPERATION OF NUCLEAR FACILITIES, AIRCRAFT NAVIGATION OR AIRCRAFT COMMUNICATION SYSTEMS, MASS TRANSIT, DIRECT LIFE SUPPORT MACHINES, OR WEAPON’S SYSTEMS, IN WHICH THE FAILURE OF THE PRODUCTS OR SERVICES COULD LEAD DIRECTLY TO DEATH, PERSONAL INJURY, OR SEVERE PHYSICAL OR ENVIRONMENTAL DAMAGE (“HIGH RISK ACTIVITIES”). ACCORDINGLY, AIRTIME CONNECT DISCLAIMS ANY EXPRESS OR IMPLIED WARRANTY OF FITNESS FOR HIGH RISK ACTIVITIES. CUSTOMER AGREES THAT AIRTIME CONNECT SHALL NOT BE LIABLE FOR ANY CLAIMS OR DAMAGES ARISING FROM OR RELATED TO THE USE OF AIRTIME CONNECT PRODUCTS OR SERVICES IN HIGH RISK ACTIVITIES OR SIMILAR APPLICATIONS."
+    },
+    "limitations_of_liability": {
+      "title": "Limitations of Liability",
+      "general": "IN NO EVENT SHALL AIRTIME CONNECT BE LIABLE UNDER ANY LEGAL THEORY: (i) TO CUSTOMER FOR ANY INCIDENTAL, CONSEQUENTIAL, SPECIAL, PUNITIVE, EXEMPLARY OR INDIRECT DAMAGES, OR FOR ANY LOST PROFITS, EVEN IF ADVISED OF THE POSSIBILITY OF THE SAME, HOWEVER CAUSED AND REGARDLESS OF THEORY OF LIABILITY, WHETHER TORT, CONTRACT, OR STRICT LIABILITY, (ii) TO CUSTOMER OR ANY THIRD PARTY FOR DAMAGES RELATING TO PERSONAL INJURY CAUSED BY INSTALLATION OR USE OF ANY AIRTIME CONNECT PRODUCT OR SERVICE, OR (iii) FOR ANY DAMAGES THE CUSTOMER MAY SUFFER FROM OR IN CONNECTION WITH THE USE OR INABILITY TO USE THE AIRTIME CONNECT SIM OR AIRTIME CONNECT APP, INCLUDING THE INABILITY TO MAKE EMERGENCY SERVICE CALLS. AIRTIME CONNECT’S TOTAL AGGREGATE LIABILITY FOR ANY OTHER DAMAGES ASSERTED BY CUSTOMER SHALL BE LIMITED TO CUSTOMER’S ACTUAL DAMAGES CAUSED BY ANY AIRTIME CONNECT PRODUCT OR SERVICE PURCHASED, LICENSED, OR USED UNDER THIS AGREEMENT, AND SHALL IN NO EVENT EXCEED THE AMOUNTS PAID TO AIRTIME CONNECT BY CUSTOMER FOR THE THREE MONTHS PRECEDING FOR NON-TOP-UP SERVICE OR THE LAST TOP-UP SERVICE FROM THE DATE OF CLAIM BY CUSTOMER, UNDER THE APPLICABLE SCHEDULE FOR THE SPECIFIC PRODUCT OR SERVICE THAT ARE THE SUBJECT OF CUSTOMER’S CLAIM AGAINST AIRTIME CONNECT. TO THE EXTENT THAT ANY PRODUCTS, SERVICES, OR FACILITIES PROVIDED HEREUNDER, OR IN RELATION TO THIS AGREEMENT, ARE PROVIDED BY THIRD PARTIES PURSUANT TO AN ARRANGEMENT WITH AIRTIME CONNECT, THE DISCLAIMERS AND LIMITATIONS OF AIRTIME CONNECT’S LIABILITY SET FORTH HEREIN, SHALL EXTEND FULLY TO SUCH THIRD PARTIES. THE DISCLAIMERS AND EXCLUSIONS CONTAINED HEREIN ARE INDEPENDENT OF ANY EXCLUSIVE REMEDY AND SHALL APPLY NOTWITHSTANDING THE FAILURE OF SUCH EXCLUSIVE REMEDY.",
+      "general2": "THE ABOVE LIMITATION INCLUDES, BUT IS NOT LIMITED TO, DAMAGES RESULTING FROM LOSS OR THEFT OF DATA, TRANSMISSION DELAYS OR FAILURES, SERVICE INTERRUPTIONS, UNAUTHORIZED ACCESS OR DAMAGE TO RECORDS, SOFTWARE PROGRAMS OR OTHER INFORMATION OR PROPERTY; LOSS OF PROFITS; COST OF COVER; OR ANY OTHER SPECIAL, INCIDENTAL, CONSEQUENTIAL, DIRECT, INDIRECT OR PUNITIVE DAMAGES, HOWEVER CAUSED. THIS LIMITATION WILL APPLY EVEN IF AIRTIME CONNECT HAS BEEN ADVISED OF, OR IS AWARE OF, THE POSSIBILITIES OF SUCH DAMAGES.",
+      "general3": "AIRTIME CONNECT DOES NOT AND CANNOT CONTROL THE QUALITY OF THE PARTICIPATING MEMBER OPERATOR’S NETWORKS IN WHICH THE SIM MAY BE USED OR INTERCONNECT WITH. THEREFORE, AIRTIME CONNECT DISCLAIMS ANY AND ALL LIABILITY THAT MAY ARISE FROM THE PERFORMANCE, INCLUDING FAILURE, OF THE PARTICIPATING MEMBER OPERATOR’S NETWORKS.",
+      "general4": "WHERE A STATE DOES NOT ALLOW THE DISCLAIMER OR LIMITATION OF DAMAGES RELATING TO PERSONAL INJURY, THE ABOVE DISCLAIMERS AND LIMITATIONS OF LIABILITY SHALL NOT BE CONSTRUED IN THAT STATE AS DISCLAIMING OR LIMITING DAMAGES TO PERSONAL INJURY."
+    },
+    "general_conditions": {
+      "title": "Changes in Regulation:",
+      "modification": "Account Holder and Airtime Connect understand and agree that regulators of the Participating Member Operator’s networks, or other bodies of competent legal jurisdiction, may impose regulations on telecommunication services. If new regulations are imposed upon Airtime Connect, then Account Holder hereby acknowledges that Airtime Connect is authorized to make changes to this Terms and Agreement that reflect the new regulations and will post such changes on its corporate website.",
+      "entire_agreement": "This Agreement constitutes the entire agreement between Account Holder and Airtime Connect and supersedes all prior agreements, understandings, or representations.",
+      "no_waiver": "The failure of Airtime Connect to enforce any right or provision of this Agreement shall not constitute a waiver of such right or provision."
+    },
+    "consent_account_holder": {
+      "title": "Consent of the Account Holder:",
+      "content": "Upon opening an account with Airtime Connect, such person becomes an Account Holder who has expressly consented to allow Airtime Connect to collect, process, use, and retain the Account Holder’s personal information according to these Terms and those within Airtime Connect’s Privacy Policy.",
+      "content2": "If you do not want to agree to our Terms and/or Privacy Policy, please do not use Airtime Connect Services, Products, App., or any of Airtime Connect’s offerings through our Website.",
+      "content3": "Airtime Connect uses the consent that you, the Account Holder, had expressly provided us upon the opening of your Airtime Connect account and/or when you use Airtime Connect Services.",
+      "content4": "Airtime Connect does not share your personal information except with affiliated third parties who work with Airtime Connect to provide your purchased Services – please refer to our Privacy Policy for details regarding sharing information with third-parties.",
+      "content5": "Account Holder's personal information is retained according to our Privacy Policy and these Terms herein.",
+      "content6": "An Account Holder may request the deletion of their account at any time by submitting a request to: compliance@Airtime.cl"
+    },
+    "termination": {
+      "title": "Termination",
+      "content": "These Terms and Conditions (“Terms”) have been created in accordance with the laws of Spain, and are intended to govern the relationship between the parties named herein. If you do not agree with these Terms, please do not use Airtime Connect Services, Products, App., or any of Airtime Connect’s offerings through our Website. The Terms are intended to",
+      "content2": "The Account Holder abuses Airtime Connect Products by improper usage, including for illegal or unethical purposes;",
+      "content3": "Any of the information provided by the Account Holder upon purchasing the Airtime Connect Products is found to be false or unauthorized;",
+      "content4": "Airtime Connect deems it in the best interests of the public to terminate the Airtime Connect Product sold; or",
+      "content5": "The Account Holder breaches any of the Account Holder’s obligations under these Terms, including Airtime Connects Privacy Policy and Terms of Use.",
+      "content6": "Upon termination, Airtime Connect shall have the right to disconnect the Account Holder’s access to Services and/or Airtime Connect Products."
+    },
+    "force_majeure": {
+      "title": "Force Majeure",
+      "content_1": "Airtime Connect shall be excused from performance of its obligations under these Terms or Agreement if such a failure to perform results from: (i) compliance with any requirement of applicable law, regulation, or judicial order; (ii) any act of God, fire, explosion, flood, strike, embargo, terrorist attack, war, insurrection, or riot; (iii) shortage of, or inability to obtain, appropriate labor, fuel, power, or raw materials; (iv) any failure or malfunction of Account Holder’s equipment, or of any equipment or services used by or otherwise provided to Account Holder by a third-party provider; or (v) without limiting the foregoing, any other cause beyond the reasonable control of the excused Party, whether of the class of causes herein before enumerated or not (each of (i) – (v) individually being a “Force Majeure Event”).",
+      "content_2": "Any delay resulting from a Force Majeure Event shall extend performance accordingly or excuse performance, in whole or in part, as may be reasonable under the circumstances."
+    },
+    "fair_use_policy": {
+      "title": "Fair Use Policy",
+      "content_1": "The use of the SIM and the purchased Service by an Account Holder is expected to be a fair data usage.",
+      "content_2": "Excessive volume or duration of data use, determined at Airtime Connects sole discretion, acting reasonably, will constitute abuse of data usage privileges by the Account Holder.",
+      "content_3": "Airtime Connect reserves the right to monitor data usage and to withdraw the Services supplied to the Account Holder at any time in case of overuse or abuse of the Service by the Account Holder.",
+      "content_4": "Airtime Connect will not be liable for reimbursement, compensation, or any subsequent loss of any SIM, eSIM, and/or Airtime Connect Product that is suspended, withdrawn, or terminated under this Fair Use Policy."
+    },
+    "jurisdiction_and_arbitration": {
+      "title": "Jurisdiction and Arbitration",
+      "content_1": "The laws of the State of California (USA) govern these Terms and the Agreement and Account Holder agrees to submit to the jurisdiction of the courts of the State of California in the county where Airtime Connect, Inc. is headquartered.",
+      "content_2": "At Airtime Connects sole discretion, any dispute, claim or controversy arising out of or relating to these Terms or Agreement or the breach, termination, enforcement, interpretation or validity thereof, including the determination of the scope or applicability of this agreement to arbitrate, shall be determined by arbitration in Palo Alto, CA before three (3) arbitrators. The arbitration shall be administered by JAMS pursuant to its Comprehensive Arbitration Rules and Procedures and in accordance with the Expedited Procedures in those Rules or pursuant to JAMS’ Streamlined Arbitration Rules and Procedures.",
+      "content_3": "Notwithstanding the previous paragraph above, Airtime Connect shall have the right to file any action necessary in any court of competent jurisdiction to seek specific performance, an injunction, or other equitable relief to restrain the other as a remedy for any actual or threatened breach."
+    },
+    "ownership": {
+      "title": "Ownership",
+      "content_1": "Nothing in these Terms or Agreement or in the Parties’ course of dealing or performance hereunder shall transfer, assign, or grant to, or be claimed to transfer, assign, or grant any right, title, or interest in, or expressly or impliedly license, including by estoppel, statutory operation, or otherwise, other than as expressly granted, any Intellectual Property Rights of Airtime Connect, its Affiliates, or any third party. Airtime Connect and its Affiliates and licensors reserve all rights thereto, except the limited rights expressly granted to Account Holder hereunder.",
+      "content_2": "All intellectual property rights in Airtime Connect Products and Services belong to Airtime Connect. The purchase or use of such Airtime Connect Products and Services by Account Holder does not imply any transfer of intellectual property rights from Airtime Connect to the Account Holder.",
+      "content_3": "Account Holder shall not engage in any act or omission that would impair the Intellectual Property Rights of Airtime Connect or its Affiliates or licensors in any Airtime Connect product or service.",
+      "content_4": "For use of Airtime Connect Trademarks and Brand, please see our Terms of Use. Upon approval of use, Airtime Connect will provide Trademarks and Brand Use Guidelines."
+    },
+    "privacy_policy_and_terms_of_use": {
+      "title": "Privacy Policy and Terms of Use",
+      "content_1": "Airtime Connect takes the Account Holder’s privacy seriously. Please refer to Airtime Connects Privacy Policy for full details at https://esim.airtimeconnect.ai/en/terms.",
+      "content_2": "Airtime Connect is committed to providing our visitors to https://esim.airtimeconnect.ai with a great experience but also protecting our rights and the rights of our users. For Airtime Connect’s Terms of Use, please visit https://esim.airtimeconnect.ai/of-use."
+    },
+    "airtime_connect_trial_plan": {
+      "title": "Airtime Connect Trial Plan",
+      "content_1": "Airtime Connect offers a free 100 MB data plan for users of its Consumer eSIM service. This plan is designed to help users familiarize themselves with Airtime Connect’s eSIM global network and provide a brief period of internet connectivity for users traveling or requiring temporary data access in over 100+ countries.",
+      "content_2": "Eligibility. The Free 100 MB Plan is available for use by all new Airtime Connect users as of 15 February 2024, with a compatible eSIM-enabled device in countries where the Airtime Connect Service is accessible for use.",
+      "content_3": "User Obligations. By using the Service, you acknowledge and agree that you are responsible for: Providing accurate and current information for service activation; maintaining the security of your account and device including using secure passwords and two-factor authentication methods; reporting any unauthorized use of your account or device, or any security breaches, immediately; avoiding prohibited use of the service, such as any activity that violates laws, regulations, or third-party rights, or that disrupts the network or services.",
+      "content_4": "Service Limitations: The list of eligible countries included in the plan is subject to change at any given time at Airtime Connect's sole discretion; the Free 100 MB Trial Plan does not constitute any type of monetary transfer to the user. Airtime Connect reserves the right to suspend a Free 100 MB Plan or an account associated with a Free Plan at any time, for any reason, including if Airtime Connect believes that the user is in violation of these Terms.",
+      "content_5": "Changes and Cancellations. Airtime Connect reserves the right to modify, suspend, or terminate the Free 100 MB Plan or these Terms at any time for any reason. Any changes will be communicated to you via the email address on file. Your continued use of the Service after any changes indicates your agreement to be bound by the modified Terms."
+    },
+    "unlimited_data_plans": {
+      "title": "Unlimited Data Plans",
+      "content_1": "The unlimited data plan offers unlimited data usage to the user for a specified period of time as determined by Airtime Connect.",
+      "content_2": "The user agrees to pay the fee for the unlimited data plan as specified by Airtime Connect.",
+      "content_3": "This plan is valid only for personal use and cannot be used for commercial or illegal activities.",
+      "content_4": "Airtime Connect reserves the right to reduce the data speed at any time.",
+      "content_5": "The reduced speed may vary depending on network coverage and traffic congestion, but will not fall below 100kbps.",
+      "content_6": "The user acknowledges that excessive data usage may result in slower internet speeds due to network management practices implemented by Airtime Connect.",
+      "content_7": "The user understands that using high-bandwidth applications, such as video streaming or online gaming, may exhaust their monthly data allowance quickly and result in reduced speeds.",
+      "content_8": "In case of any violation of these terms and conditions, including unauthorized use of the unlimited data plan, Airtime Connect reserves the right to terminate the service without prior notice.",
+      "content_9": "Airtime Connect reserves the right to modify or discontinue this unlimited data plan at any time without prior notice.",
+      "content_10": "By purchasing this unlimited data plan, the user agrees to comply with all applicable laws and regulations regarding internet usage and content access.",
+      "content_11": "The user understands that this plan does not guarantee uninterrupted or error-free internet connectivity and holds no liability against any disruptions caused by factors beyond our control such as natural disasters, technical issues, etc.",
+      "content_12": "All other terms mentioned in the general terms and conditions of Airtime Connect are also applicable to this unlimited data plan.",
+      "content_13": "The user agrees to these terms and conditions upon subscribing to the unlimited data plan and any violation of these terms may result in immediate termination of the service without refund."
+    }
+  },
+  "esimSectionHome": {
+    "titleHead": "Why choose the Airtime Connect eSIM for travelers?",
+    "title2": "World Coverage",
+    "title3": "Get connected instantly in over 149 countries with our extensive global network.",
+    "title4": "Easy activation and administration",
+    "title5": "Activate your eSIM with a few simple taps and manage it through our easy-to-use app.",
+    "title6": "Affordable Data Plans",
+    "title7": "Take advantage of our competitive rates with no hidden fees. Choose from a variety of plans to suit your travel needs",
+    "sectionAccordion1": {
+      "title": "User authentication",
+      "content": "ESIM uses a secure hardware module to validate the user's identity. This module can be connected to a mobile device, such as a smartphone or tablet, and the user's security key must be entered to access to services."
+    },
+    "sectionAccordeon2": {
+      "title": "Network Security",
+      "content": "ESIM provides complete network protection, including in-module network protection"
+    },
+    "sectionHome2": {
+      "title": "Tailored for every type of",
+      "content": "Whether you are a solo adventurer, a business traveler or a family. Our eSIM solutions meet the needs of every traveler. Experience the convenience of staying connected without the need to juggle multiple SIM cards.",
+      "content2": "traveler",
+      "button": "See more"
+    }
+  },
+  "carousel_title": {
+    "main_title": "Work, Travel, Discover!",
+    "title": "Your travel has just begun.",
+    "description": "A simple way to stay connected and in touch with those who matter while traveling abroad."
+  },
+  "improvementsSectionText": {
+    "textLink1": "Home",
+    "link2": "My eSIMs",
+    "link3": "Configuration",
+    "link4": "Logout"
+  },
+  "forgot_password_modal": {
+    "step_one": {
+      "title": "Did you forget your password?",
+      "subTitle": "Don't worry, we will send you an email with instructions."
+    },
+    "step_two": {
+      "title": "Reset password",
+      "subTitle": "We have sent you a code to"
+    },
+    "step_three": {
+      "title": "New password",
+      "subTitle": "Enter your new password",
+      "input_error_messages": {
+        "password_length": "Password must be at least 8 characters long",
+        "password_verify_length": "Password must be at least 8 characters long",
+        "password_match": "Passwords must match!",
+        "password_uppercase": "Must include at least 1 uppercase letter (A-Z).",
+        "password_number": "Must include at least 1 number (0-9)."
+      }
+    },
+    "step_button": "Reset password"
+  },
+  "select_language": {
+    "language_english": "English",
+    "language_spanish": "Spanish",
+    "language_portuguese": "Portuguese",
+    "iconLang": "Language"
+  },
+  "translate_notification": {
+    "shared_email": {
+      "notification1": "Esim sent by email.",
+      "notification2": "An error occurred while sending the esim."
+    },
+    "register_form": {
+      "notification1": "Account created successfully",
+      "notification2": "Your AirTime account has been created successfully.",
+      "notification3": "Error creating account",
+      "notification4": "There was an error creating your AirTime account. Please try again.",
+      "notification5": "Error creating account:",
+      "notification6": "Registration process completed",
+      "email_is_already_exist": "The email is already in use"
+    },
+    "login": {
+      "notification1": "Login successfully.",
+      "notification2": "Something went wrong, please try again.",
+      "notification3": "Invalid credentials."
+    },
+    "esim_status": {
+      "notification1": "Installation obtained",
+      "notification2": "Error obtaining consumption data."
+    },
+    "esim_installation": {
+      "notification1": "Installation obtained",
+      "notification2": "An error occurred obtaining the installation"
+    },
+    "checkout": {
+      "notification1": "Checkout created.",
+      "notification2": "Error creating checkout, try again."
+    }
+  },
+  "shopping_card": {
+    "text": "Plan added to cart."
+  },
+  "common": {
+    "loading": "Loading...",
+    "load_more": "Load more"
+  },
+
+
+"partners": {
+  "page": {
+    "title": "Become our Partner"
+  },
+  "intro": {
+    "heading": "AirtimeEsim Affiliate Program",
+    "highlightPrefix": "If your customers travel, you can monetize their connectivity needs",
+    "highlightEmphasis": "TODAY",
+    "description1": "Whether you are a travel agent, social media influencer, nonprofit organization, sports team, rental car agency, a school planning an end-of-year trip, or even an airline, you are just one step away from unlocking a new revenue stream. By helping your clients stay connected with high-speed local data when they travel to any of the 190+ countries around the world, you can add real value to their travel experience.",
+    "description2": "Joining Airtime's eSIM affiliate program is completely free to set up. There are no minimum sales requirements, and we offer several partnership models designed to benefit both your customers and your business. You can choose the option that best fits your organization and revenue goals.",
+    "description3": "Simply complete the form below, and a member of our international sales team will contact you to walk you through the available options and help you get started.",
+    "description4Prefix": "We look forward to partnering with you",
+    "description4Emphasis": "TODAY"
+  },
+  "sections": {
+    "company": "Company details",
+    "contact": "Contact details",
+    "socialMedia": "Social media",
+    "intentions": "Intentions"
+  },
+  "fields": {
+    "companyName": {
+      "label": "Company name",
+      "placeholder": "My Company Ltd."
+    },
+    "taxId": {
+      "label": "Tax ID",
+      "placeholder": "12-3456789"
+    },
+    "country": {
+      "label": "Country",
+      "placeholder": "Chile"
+    },
+    "position": {
+      "label": "Role / Position",
+      "placeholder": "Sales Manager"
+    },
+    "address": {
+      "label": "Address",
+      "placeholder": "Company address"
+    },
+    "city": {
+      "label": "City",
+      "placeholder": "City",
+      "labelProvince": "Province",
+      "labelRegion": "Region",
+      "labelState": "State"
+    },
+    "commercialTour": {
+      "label": "Category",
+      "placeholder": "Describe your category"
+    },
+    "requestType": {
+      "label": "Request type",
+      "placeholder": "Select request type"
+    },
+    "fullName": {
+      "label": "Full name",
+      "placeholder": "John Doe"
+    },
+    "email": {
+      "label": "Email",
+      "placeholder": "john@company.com"
+    },
+    "phone": {
+      "label": "Phone",
+      "placeholder": "+1 555 123 4567"
+    },
+    "socialPlatform": {
+      "label": "Platform",
+      "placeholder": "Select platform"
+    },
+    "socialUrl": {
+      "label": "URL",
+      "placeholder": "https://..."
+    },
+      "businessIntention": {
+    "label": "What would you like to do with our eSIMs?"
+    },
+    "salesScope": {
+      "label": "Sales scope"
+    },
+    "willInvestInAds": {
+      "label": "Will you invest in advertising?"
+    }
+  },
+  "requestTypes": {
+    "OWN_USE": "Personal individual",
+    "INFLUENCE": "Influencer",
+    "TECH_COMPANY": "Tech company",
+    "TRAVEL_AGENCY": "Travel agency",
+    "OTHER": "Other"
+  },
+  "businessIntentions": {
+  "SELL_TO_END_CUSTOMERS": "Sell eSIMs to end customers",
+  "RESELL_TO_AGENCIES": "Resell / distribute to other agencies",
+  "BOTH": "Both"
+  },
+  "salesScopes": {
+    "NATIONAL": "National"
+  ,
+    "INTERNATIONAL": "International"
+  },
+  "common": {
+    "yes": "Yes",
+    "no": "No"
+  },
+  "actions": {
+    "submit": "Submit request",
+    "sending": "Sending...",
+    "addSocialMedia": "Add social media"
+  },
+  "success": {
+    "title": "Request sent",
+    "description": "A member of our international sales team will contact you to walk you through the available options and help you get started.",
+    "cta": "Send another request"
+  }
+}
+}
